@@ -38,6 +38,22 @@
 
 ---
 
+## 🚀 Run in Google Colab
+
+You can run this project in Google Colab using the provided notebook:
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Playback89/MiniMax-Remover/blob/main/MiniMax_Remover_Colab.ipynb)
+
+### Instructions
+
+1. Open the notebook in Google Colab.
+2. Run the cells in order.
+3. The notebook will guide you through cloning the repository, installing dependencies, downloading models, and running the demo.
+4. You will be prompted to upload a video and a mask file.
+5. The output video will be displayed in the notebook.
+
+---
+
 ## 🛠️ Installation
 
 All dependencies are listed in `requirements.txt`.
